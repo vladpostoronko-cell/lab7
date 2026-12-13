@@ -1,0 +1,117 @@
+
+            * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            }
+            .Communication h2{
+                display: flex;
+                justify-content: center;
+            }
+            body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background: #f4f6f8;
+            }
+            .feedback-wrapper {
+                padding: 0 100px;
+            }
+            
+            .form-group:last-child { margin-bottom: 0; }
+
+            .feedback-form {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 480px;
+            }
+
+            .feedback-form h2 {
+            margin-bottom: 24px;
+            font-size: 24px;
+            color: #1a1a1a;
+            text-align: center;
+            }
+
+            .form-group {
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            }
+
+            .form-group label {
+            margin-bottom: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #333;
+            }
+
+            .form-group input,
+            .form-group textarea {
+            padding: 12px 14px;
+            font-size: 15px;
+            font-family: inherit;
+            border: 2px solid #d1d5db;
+            border-radius: 8px;
+            background: #fafafa;
+            transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+            outline: none;
+            resize: vertical;
+            }
+
+            .form-group input:focus,
+            .form-group textarea:focus {
+            border-color: #3b82f6;
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+            }
+
+            .error-message {
+            display: none;
+            margin-top: 6px;
+            font-size: 13px;
+            color: #dc2626;
+            }
+
+            .form-group input:not(:placeholder-shown):invalid,
+            .form-group textarea:not(:placeholder-shown):invalid {
+            border-color: #dc2626;
+            background: #fef2f2;
+            }
+
+            .form-group input:not(:placeholder-shown):invalid ~ .error-message,
+            .form-group textarea:not(:placeholder-shown):invalid ~ .error-message {
+            display: block;
+            }
+
+            .form-group input:not(:placeholder-shown):valid,
+            .form-group textarea:not(:placeholder-shown):valid {
+            border-color: #16a34a;
+            }
+
+            .btn {
+            width: 100%;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #fff;
+            background: #3b82f6;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.1s;
+            }
+
+            .btn:hover {
+            background: #2563eb;
+            }
+
+            .btn:active {
+            transform: scale(0.98);
+            }
+
+            .btn:focus-visible {
+            outline: 3px solid rgba(59, 130, 246, 0.5);
+            outline-offset: 2px;
+            }

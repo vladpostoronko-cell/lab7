@@ -1,0 +1,13 @@
+:root {
+    color-scheme: dark;
+    --lab-bg: #171b24;
+    --lab-surface: #222a38;
+    --lab-text: #e9edf7;
+    --lab-muted: #aeb9cc;
+    --lab-border: #455165;
+    --lab-accent: #9bb5ff;
+    --lab-on-accent: #142141;
+    --lab-soft: #2c3b5a;
+    --lab-error: #ffc5bd;
+    --lab-error-bg: #542a31;
+}

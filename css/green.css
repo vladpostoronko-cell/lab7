@@ -1,0 +1,12 @@
+:root {
+    --lab-bg: #e6f0e7;
+    --lab-surface: #f7fcf7;
+    --lab-text: #18382a;
+    --lab-muted: #507262;
+    --lab-border: #b8d1bf;
+    --lab-accent: #236b4d;
+    --lab-on-accent: #ffffff;
+    --lab-soft: #daede0;
+    --lab-error: #a62525;
+    --lab-error-bg: #fbe8e8;
+}
